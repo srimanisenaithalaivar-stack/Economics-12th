@@ -1,0 +1,6 @@
+{
+  "name": "Economics Pro",
+  "description": "Complete offline Maharashtra State Board Class 12 HSC Economics study platform with master notes, board exam answers, numerical solver lab, labelled economic diagrams, chapter tests, and progress tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

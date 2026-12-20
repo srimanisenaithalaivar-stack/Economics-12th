@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Economics Pro</string>
+    <string name="app_tagline">Master Economics. Master Your Boards.</string>
+    <string name="board_subtitle">Maharashtra State Board · Class 12 Commerce</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_chapters">Chapters</string>
+    <string name="nav_board_master">Board</string>
+    <string name="nav_practice">Practice</string>
+    <string name="nav_revision">Revision</string>
+    <string name="nav_progress">Progress</string>
+    <string name="search_hint">Search terms, formulas, definitions, Q&amp;A…</string>
+    <string name="continue_learning">Continue Learning</string>
+    <string name="numerical_master">Numerical Master</string>
+    <string name="diagram_library">Diagram Library</string>
+    <string name="offline_badge">100% Offline · No Ads</string>
+    <string name="empty_bookmarks_title">No Bookmarks Yet</string>
+    <string name="empty_bookmarks_desc">Tap the bookmark icon on any chapter topic, definition, formula, or board answer to build your personal revision sheet.</string>
+    <string name="empty_weak_title">No Weak Topics Yet</string>
+    <string name="empty_weak_desc">Take chapter tests to automatically track questions that need extra revision.</string>
+    <string name="empty_search_title">No Matches Found</string>
+    <string name="empty_search_desc">Try searching for demand, elasticity, GDP, index, RBI, budget, or foreign trade.</string>
+    <string name="reset_progress_title">Reset Study Progress?</string>
+    <string name="reset_progress_desc">This will clear all completed chapters, test scores, weak topics, and bookmarks stored on this device.</string>
+</resources>
